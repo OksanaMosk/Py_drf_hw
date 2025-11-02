@@ -10,9 +10,9 @@ app.config_from_object('django.conf:settings', namespace='CELERY')
 app.autodiscover_tasks()
 
 app.conf.beat_schedule = {
-    'send_spam_every_month': {
-        'task': 'core.services.email_service.spam',
-        'schedule': crontab(minute=0, hour=0, day_of_month=1),
-        'args': (),
-    }
+    # 'send_spam_every_month': {
+    #     'task': 'core.services.email_service.spam',
+    #     'schedule': crontab(minute=0, hour=0, day_of_month=1),
+    #     'args': (),
+    # }
 }

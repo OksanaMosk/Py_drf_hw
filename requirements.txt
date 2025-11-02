@@ -1,3 +1,6 @@
+djangorestframework-simplejwt
+djangochannelsrestframework
+channels
 celery
 asgiref==3.10.0
 Django==5.2.7
