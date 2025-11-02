@@ -9,8 +9,9 @@ https://docs.djangoproject.com/en/5.2/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
-import os
+
 from pathlib import Path
+
 
 from .extra_conf import *
 
@@ -28,7 +29,11 @@ SECRET_KEY = os.environ.get("SECRET_KEY")
 DEBUG = os.environ.get("DEBUG")=="True"
 
 ALLOWED_HOSTS = []
+
+
 AUTH_USER_MODEL = 'user.UserModel'
+
+
 
 # Application definition
 
@@ -40,6 +45,8 @@ INSTALLED_APPS = [
     'rest_framework',
     'rest_framework_simplejwt',
     'rest_framework_simplejwt.token_blacklist',
+    'django_celery_results',
+    'django_celery_beat',
 
     # my apps
     'core',

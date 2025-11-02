@@ -4,15 +4,26 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b04446ee-e356-4be2-8a96-a0c95b632f3c" name="Changes" comment="lesson-7">
-      <change afterPath="$PROJECT_DIR$/backend/apps/auth/serializers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/templates/recovery.html" afterDir="false" />
+    <list default="true" id="b04446ee-e356-4be2-8a96-a0c95b632f3c" name="Changes" comment="task_hw_7">
+      <change afterPath="$PROJECT_DIR$/backend/configs/celery.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/configs/extra_conf/celery_conf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/core/handlers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/core/handlers/error_handler.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/templates/spam.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Py_drf_hw.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Py_drf_hw.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auth/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auth/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auth/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auth/views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/enums/action_token_enum.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/enums/action_token_enum.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/user/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/user/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/user/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/user/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/configs/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/configs/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/configs/extra_conf/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/configs/extra_conf/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/configs/extra_conf/rest_conf.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/configs/extra_conf/rest_conf.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/configs/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/configs/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/core/services/email_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/services/email_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/core/services/jwt_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/services/jwt_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/poetry.lock" beforeDir="false" afterPath="$PROJECT_DIR$/poetry.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,7 +44,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="hw-7" />
+        <entry key="$PROJECT_DIR$" value="hw-task-7" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -74,14 +85,14 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;hw-task-7&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/fast/PycharmProjects/Py_drf_hw&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;hw-8&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/fast/PycharmProjects/Py_drf_hw/backend/templates&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;database.query.execution&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
     &quot;settings.editor.splitter.proportion&quot;: &quot;0.28134558&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
@@ -93,6 +104,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\backend\templates" />
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -163,7 +175,9 @@
       <workItem from="1761588549903" duration="6206000" />
       <workItem from="1761669926234" duration="17805000" />
       <workItem from="1761722611567" duration="22762000" />
-      <workItem from="1761759235183" duration="1266000" />
+      <workItem from="1761759235183" duration="6964000" />
+      <workItem from="1761810610812" duration="11911000" />
+      <workItem from="1761898925310" duration="11145000" />
     </task>
     <task id="LOCAL-00001" summary="hw1">
       <option name="closed" value="true" />
@@ -237,7 +251,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761745899064</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="task_hw_7">
+      <option name="closed" value="true" />
+      <created>1761760761849</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1761760761849</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -262,17 +284,7 @@
     <MESSAGE value="hw-4" />
     <MESSAGE value="hw-5" />
     <MESSAGE value="lesson-7" />
-    <option name="LAST_COMMIT_MESSAGE" value="lesson-7" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
-          <url>file://$PROJECT_DIR$/backend/configs/settings.py</url>
-          <line>11</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="task_hw_7" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_hw_7" />
   </component>
 </project>
