@@ -54,7 +54,8 @@ INSTALLED_APPS = [
     'apps.pizza',
     'apps.pizza_shops',
     'apps.user',
-    'apps.auth'
+    'apps.auth',
+    'apps.chat'
 ]
 
 MIDDLEWARE = [
