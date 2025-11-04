@@ -1,5 +1,5 @@
 
-from rest_framework.generics import ListAPIView, RetrieveUpdateDestroyAPIView, UpdateAPIView
+from rest_framework.generics import RetrieveUpdateDestroyAPIView, UpdateAPIView, ListCreateAPIView
 from rest_framework.permissions import AllowAny
 
 from .filter import PizzaFilter
@@ -7,7 +7,7 @@ from .models import PizzaModel
 from .serializers import PizzaPhotoSerializer, PizzaSerializer
 
 
-class PizzaListCreateView(ListAPIView):
+class PizzaListCreateView(ListCreateAPIView):
     serializer_class = PizzaSerializer
     queryset = PizzaModel.objects.all()
     filterset_class = PizzaFilter
