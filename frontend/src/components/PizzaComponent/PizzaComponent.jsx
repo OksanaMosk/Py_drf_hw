@@ -1,4 +1,5 @@
 import React from 'react';
+import styles from "./PizzaComponent.module.css"
 
 const PizzaComponent = ({pizza}) => {
     console.log("Pizza data:", pizza)
@@ -13,7 +14,7 @@ const PizzaComponent = ({pizza}) => {
         photo
     } = pizza
     return (
-        <div>
+        <div className={styles.cardWrapper}>
             <div>
                 <p>ID:{id}</p>
                 <p>Day: {day}</p>

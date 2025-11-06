@@ -1,9 +1,9 @@
 import React from 'react';
 import {Outlet} from "react-router";
-
+import styles from "./MainLayout.module.css"
 const MainLayout = () => {
     return (
-        <div>
+        <div className={styles.layoutWrapper}>
            <Outlet/>
         </div>
     );

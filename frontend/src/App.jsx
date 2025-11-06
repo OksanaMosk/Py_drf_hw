@@ -11,14 +11,14 @@ const App = () => {
     }, []);
     return (
         <div>
-            {pizzas.map(pizza => (
-                <div key={pizza.id}>
-                    <h3>{pizza.name}</h3>
-                    <p>{pizza.price}</p>
-                    <p>{pizza.size}</p>
+    {/*        {pizzas.map(pizza => (*/}
+    {/*            <div key={pizza.id}>*/}
+    {/*                <h3>{pizza.name}</h3>*/}
+    {/*                <p>{pizza.price}</p>*/}
+    {/*                <p>{pizza.size}</p>*/}
 
-                </div>
-    ))}
+    {/*            </div>*/}
+    {/*))}*/}
   </div>
 )
 };

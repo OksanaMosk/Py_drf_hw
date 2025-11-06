@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from 'react';
-import PizzaComponent from "./PizzaComponent";
+import PizzaComponent from "./PizzaComponent/PizzaComponent";
 import {pizzaService} from "../services/pizzaService";
 import {socketService} from "../services/socketService";
 
@@ -34,7 +34,7 @@ const PizzasComponent = () => {
     }
 
     return (
-        <div>
+         <div style={{display: 'flex', gap: '10px'}}>
             {
                 pizzas.map(pizza => <PizzaComponent key={pizza.id} pizza={pizza} />)
             }

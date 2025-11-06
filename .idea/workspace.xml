@@ -4,12 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b04446ee-e356-4be2-8a96-a0c95b632f3c" name="Changes" comment="task_hw_10">
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+    <list default="true" id="b04446ee-e356-4be2-8a96-a0c95b632f3c" name="Changes" comment="task_hw_11">
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/Chat.module.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/PizzaComponent/PizzaComponent.module.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/layouts/MainLayout.module.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/apps/chat/consumers.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/chat/consumers.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/apps/chat/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/chat/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/configs/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/configs/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/asset-manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/client/asset-manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/client/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/static/js/main.f58f7c20.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/static/js/main.f58f7c20.js.LICENSE.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/client/static/js/main.f58f7c20.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/Chat.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/Chat.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/PizzaComponent.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/PizzaComponent/PizzaComponent.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/PizzasComponent.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/PizzasComponent.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/layouts/MainLayout.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/layouts/MainLayout.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,7 +45,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="hw-10" />
+        <entry key="$PROJECT_DIR$" value="hw-11" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -43,12 +56,12 @@
     &quot;assignee&quot;: &quot;OksanaMosk&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/OksanaMosk/Py_drf_hw.git",
-    "accountId": "1e937f43-bff5-49d0-85f0-0a85759477d6"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/OksanaMosk/Py_drf_hw.git&quot;,
+    &quot;accountId&quot;: &quot;1e937f43-bff5-49d0-85f0-0a85759477d6&quot;
   }
-}]]></component>
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/frontend/src/router.js" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -66,36 +79,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.pycharm.django.structure.promotion.once.per.project": "true",
-    "git-widget-placeholder": "hw-11",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/fast/PycharmProjects/Py_drf_hw",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.standard": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.standard": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable",
-    "settings.editor.splitter.proportion": "0.28134558",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;hw-12&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/fast/PycharmProjects/Py_drf_hw&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.standard&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.standard&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.28134558&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\frontend\components" />
@@ -104,10 +117,10 @@
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\frontend\src" />
+      <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\frontend\src\components\PizzaComponent" />
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\backend\apps" />
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\backend" />
       <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw" />
-      <recent name="C:\Users\fast\PycharmProjects\Py_drf_hw\apps" />
     </key>
   </component>
   <component name="RunManager">
@@ -181,7 +194,10 @@
       <workItem from="1762115784925" duration="5361000" />
       <workItem from="1762158896357" duration="14438000" />
       <workItem from="1762179990722" duration="19082000" />
-      <workItem from="1762243896406" duration="21840000" />
+      <workItem from="1762243896406" duration="28717000" />
+      <workItem from="1762330189329" duration="22080000" />
+      <workItem from="1762367423725" duration="8831000" />
+      <workItem from="1762405928040" duration="649000" />
     </task>
     <task id="LOCAL-00001" summary="hw1">
       <option name="closed" value="true" />
@@ -287,7 +303,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762263795221</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="task_hw_11">
+      <option name="closed" value="true" />
+      <created>1762281526654</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1762281526655</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -319,6 +343,7 @@
     <MESSAGE value="task_hw_8" />
     <MESSAGE value="task_hw_9" />
     <MESSAGE value="task_hw_10" />
-    <option name="LAST_COMMIT_MESSAGE" value="task_hw_10" />
+    <MESSAGE value="task_hw_11" />
+    <option name="LAST_COMMIT_MESSAGE" value="task_hw_11" />
   </component>
 </project>
